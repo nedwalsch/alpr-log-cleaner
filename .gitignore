@@ -1,0 +1,5 @@
+# Real logs and anything made from them stay off GitHub.
+*.csv
+!sample/network_audit.csv
+*.part
+__pycache__/
